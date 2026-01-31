@@ -1,39 +1,43 @@
-# Math Game (C++)
+# 🧮 Math Quiz Game (C++)
 
-A simple console-based math game implemented in C++.
+A console-based interactive math quiz game built using C++ to help users practice arithmetic operations in a fun and engaging way.
 
-## About the Project
-This project is a console math quiz game where the player answers a set of math questions.
-The player can choose the number of questions, the difficulty level, and the type of mathematical operations.
+## 🚀 Features
+- Multiple difficulty levels (Easy, Medium, Hard, Mixed)
+- Random question generation (no repetition)
+- Supports +, -, *, / operations
+- Automatic answer validation
+- Real-time scoring system
+- Sound effects and visual feedback
+- Detailed final results summary
+- Replayable sessions
 
-The game generates questions dynamically based on the selected level and operation type.
-After answering all questions, the final results are displayed, including correct answers, wrong answers, and pass or fail status.
+## 🛠️ Tech Stack
+- C++
+- Procedural Programming
+- Structs & Enums
+- Modular functions
+- Windows console utilities (sound + colors)
 
-The project was created as part of practicing C++ fundamentals, problem solving, and applying clean code principles.
+## 🧠 Challenges Solved
+- Generating fully randomized questions dynamically
+- Managing game state across multiple rounds
+- Validating user input safely
+- Designing clean and maintainable architecture
+- Improving user experience using sound/visual feedback
 
-## Game Features
-- Choose number of questions (from 1 to 100)
-- Multiple difficulty levels (Easy, Medium, Hard, Mix)
-- Multiple operation types (Add, Subtract, Multiply, Divide, Mix)
-- Randomly generated math questions
-- Immediate feedback after each answer
-- Final quiz results summary
-- Console color changes based on correct or wrong answers
-- Option to replay the game
+## 🎯 Outcome
+The game acts as a lightweight educational tool that helps students:
+- Improve mental math speed
+- Practice calculations interactively
+- Track their performance instantly
 
-## Project Structure
-The project is intentionally kept simple and clean.
+## ▶️ How to Run
+1. Compile the project using any C++ compiler
+2. Run the executable
+3. Choose difficulty and operations
+4. Start solving questions!
 
-## What I Learned
-While working on this project, I practiced and improved:
-- Using structs to store complex data such as questions and quiz results
-- Organizing code into small, clear functions
-- Applying clean code concepts to improve readability and maintainability
-- Working with enums to represent levels and operation types
-- Generating random values based on different conditions
-- Validating user input to prevent invalid entries
-- Managing program flow for quizzes and repeated gameplay
+---
 
-## Notes
-This project focuses on logic, structure, and clean implementation rather than advanced features.
-It was written as a practice project while learning C++ and improving problem solving skills.
+Made with ❤️ using C++

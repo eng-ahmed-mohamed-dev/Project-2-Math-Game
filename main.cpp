@@ -1,6 +1,7 @@
 #include <iostream>
 #include <cstdlib>
 #include <ctime>
+#include <windows.h>
 
   using namespace std;
 
@@ -29,6 +30,11 @@ struct stQuiz
 	bool IsPass = false;
 };
 
+void PlayClickSound()
+{
+	Beep(1200, 40);
+}
+
 short ReadHowManyQuestions()
 {
 	short NumberOfQuestions;
@@ -37,6 +43,7 @@ short ReadHowManyQuestions()
 	{
 		cout << "How Many Questions do you want to answer ? ";
 		cin >> NumberOfQuestions;
+		PlayClickSound();
 
 	} while (NumberOfQuestions < 1 || NumberOfQuestions > 100);
 
@@ -51,6 +58,7 @@ enQuestionsLevel ReadQuestionsLevel()
 	{
 		cout << "Enter Questions Level [1] Easy, [2] Med, [3] Hard, [4] Mix ? ";
 		cin >> QuestionsLevel;
+		PlayClickSound();
 
 	} while (QuestionsLevel < 1 || QuestionsLevel > 4);
 
@@ -65,6 +73,7 @@ enOperationType ReadOpType()
 	{
 		cout << "Enter Operation Type [1] Add, [2] Sub, [3] Mul, [4] Div, [5] Mix ? ";
 		cin >> OpType;
+		PlayClickSound();
 
 	} while (OpType < 1 || OpType > 5);
 
@@ -189,16 +198,32 @@ short ReadQuestionAnswer()
 	return Answer;
 }
 
+void PlayWinSound()
+{
+	Beep(900, 120);
+	Beep(1100, 120);
+	Beep(1300, 120);
+	Beep(1600, 250);
+}
+
+void PlayLoseSound()
+{
+	Beep(800, 150);
+	Beep(600, 150);
+	Beep(400, 400);
+}
+
 void SetScreenColor(bool Right)
 {
 	if (Right)
 	{
 		system("color 2F");
+		PlayWinSound();
 	}
 	else
 	{
 		system("color 4F");
-		cout << "\a";
+		PlayLoseSound();
 	}
 }
 
@@ -301,6 +326,7 @@ void StartGame()
 
 		cout << endl << "Do you want to Play again? Y/N? ";
 		cin >> PlayAgain;
+		PlayClickSound();
 
 	} while (PlayAgain == 'Y' || PlayAgain == 'y');
 }
